@@ -1,5 +1,3 @@
-# ArtC Workspace-Lib-Package 工程模型架构设计
-
 > 状态：正式  
 > 日期：2026-03
 

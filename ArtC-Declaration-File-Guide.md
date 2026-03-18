@@ -1,5 +1,3 @@
-# **ArtC Declaration File Guide**
-
 ## 1. 引言
 
 ArtC 作为一门系统编程语言，其核心设计目标之一是与现有 C 语言生态无缝集成。为了在保持类型安全的同时，高效地调用外部代码（无论是 C 库还是 ArtC 库），ArtC 借鉴了 TypeScript 与 JavaScript 的互操作理念，引入了 **“声明文件”** 机制。
